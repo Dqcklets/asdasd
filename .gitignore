@@ -1,0 +1,7 @@
+# To prevent overwriting, these files will be ignored when downloading & uploading to this repository.
+
+*.score.ini
+*.optkr
+
+# uniqueID is used to uniquely identify charts when loaded in OpenTaiko. Multiple charts with the same uniqueID value will be recognized as the same song, and scores + favorites will be synchronized between them.
+# If your custom charts folder contains its own uniqueID.json files, please remove this entry. Note that this will overwrite all uniqueIDs that are not part of this folder.
