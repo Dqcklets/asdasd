@@ -1,8 +1,5 @@
 ﻿#TITLE:Anime
-#GENRE:Anime
-#BOXEXPLANATION1:Here you'll find some
-#BOXEXPLANATION2:Anime opening songs or endings that I like
-#BGTYPE:4
-#BGCOLOR:#a047ff
-#BOXTYPE:0
-#BOXCOLOR:#a047ff
+#TITLEJA:アニメ
+#GENRE:アニメ
+#BACKCOLOR:#FF9800
+#FORECOLOR:#9c4002
